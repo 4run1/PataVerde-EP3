@@ -19,7 +19,7 @@ public class ConexionBD {
     // =====================================================================
     private static final String URL = "jdbc:oracle:thin:@//localhost:1521/XEPDB1";
     private static final String USUARIO = "PATAVERDE";
-    private static final String CLAVE = "aruni07";
+    private static final String CLAVE = "clavePataVerde";
 
     private ConexionBD() {
     }
